@@ -14,7 +14,7 @@ public class ReportGenerator {
     public void generate() {
         try {
             FileWriter writer = new FileWriter(outputFile);
-            writer.write("===== USER ACTIVITY REPORT =====\n");
+            writer.write("");
 
             for (Map.Entry<String, Integer> entry : aggregator.activityMap.entrySet()) {
                 writer.write(entry.getKey() + ": " + entry.getValue() + " actions\n");
